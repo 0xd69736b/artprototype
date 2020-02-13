@@ -1,0 +1,630 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c10c0be6d28fe4d539c4a39822fe301c, type: 3}
+  m_Name: elf_m_all_in_one_2
+  m_EditorClassIdentifier: 
+  m_ApiVersion: 4
+  m_Sprite: {fileID: 107724361454854550, guid: 019b9bba2cf322744a91fd3ef6213d54, type: 3}
+  m_SharedMesh: {fileID: 3743523953643650147}
+  m_SharedMaterials: []
+--- !u!114 &1685713751879494525
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e715ea371f114f4a8d2584ad476634d, type: 3}
+  m_Name: elf_m_all_in_one_2_Data
+  m_EditorClassIdentifier: 
+  m_PivotPoint: {x: 206.30516, y: 283.4797}
+  m_Vertices:
+  - {x: 237.49298, y: 386.82425}
+  - {x: 208.49298, y: 428.82425}
+  - {x: 204.49298, y: 453.82425}
+  - {x: 180.49298, y: 501.82425}
+  - {x: 147.49298, y: 554.8242}
+  - {x: 110.49298, y: 581.8242}
+  - {x: 107.49298, y: 581.8242}
+  - {x: 101.49298, y: 577.8242}
+  - {x: 72.49298, y: 581.8242}
+  - {x: 47.49298, y: 581.8242}
+  - {x: 43.49298, y: 576.8242}
+  - {x: 41.49298, y: 563.8242}
+  - {x: 41.49298, y: 531.8242}
+  - {x: 43.49298, y: 503.82425}
+  - {x: 50.49298, y: 485.82425}
+  - {x: 57.49298, y: 466.82425}
+  - {x: 64.49298, y: 450.82425}
+  - {x: 62.49298, y: 386.82425}
+  - {x: 94.49298, y: 345.82425}
+  - {x: 142.49298, y: 292.82425}
+  - {x: 174.49298, y: 280.82425}
+  - {x: 192.49298, y: 268.82425}
+  - {x: 206.49298, y: 268.82425}
+  - {x: 217.49298, y: 273.82425}
+  - {x: 223.49298, y: 290.82425}
+  - {x: 234.49298, y: 325.82425}
+  - {x: 237.49298, y: 356.82425}
+  - {x: 128.99298, y: 568.3242}
+  - {x: 58.962276, y: 568.54877}
+  - {x: 108.99298, y: 573.7426}
+  - {x: 94.24779, y: 555.57947}
+  - {x: 204.41336, y: 287.99942}
+  - {x: 104.09473, y: 477.68127}
+  - {x: 81.30685, y: 508.16852}
+  - {x: 146.19661, y: 431.67682}
+  - {x: 174.89381, y: 347.23706}
+  - {x: 134.09703, y: 380.4684}
+  m_BoneWeights:
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  - weight0: 1
+    weight1: 0
+    weight2: 0
+    weight3: 0
+    boneIndex0: 0
+    boneIndex1: 0
+    boneIndex2: 0
+    boneIndex3: 0
+  m_Edges:
+  - index1: 0
+    index2: 1
+  - index1: 1
+    index2: 2
+  - index1: 3
+    index2: 2
+  - index1: 4
+    index2: 3
+  - index1: 5
+    index2: 27
+  - index1: 6
+    index2: 5
+  - index1: 7
+    index2: 6
+  - index1: 7
+    index2: 8
+  - index1: 9
+    index2: 8
+  - index1: 10
+    index2: 9
+  - index1: 11
+    index2: 10
+  - index1: 12
+    index2: 11
+  - index1: 13
+    index2: 12
+  - index1: 14
+    index2: 13
+  - index1: 15
+    index2: 14
+  - index1: 16
+    index2: 15
+  - index1: 17
+    index2: 16
+  - index1: 18
+    index2: 17
+  - index1: 19
+    index2: 18
+  - index1: 20
+    index2: 19
+  - index1: 21
+    index2: 20
+  - index1: 22
+    index2: 21
+  - index1: 23
+    index2: 22
+  - index1: 24
+    index2: 23
+  - index1: 25
+    index2: 24
+  - index1: 26
+    index2: 25
+  - index1: 0
+    index2: 26
+  - index1: 27
+    index2: 4
+  m_Holes: []
+  m_Indices: 1d0000001b0000001e0000000f0000000e00000021000000070000001e0000000800000006000000050000001d0000002400000012000000110000001000000022000000110000001c0000001e0000000c0000000e0000000d000000210000000b0000000a0000001c00000009000000080000001c0000001f000000190000001800000021000000200000000f0000000a000000090000001c0000001c000000080000001e00000020000000100000000f0000001c0000000c0000000b0000001e0000001b000000040000000400000003000000200000001d000000050000001b00000023000000190000001f000000020000000100000022000000070000001d0000001e000000150000001f0000001600000014000000230000001f0000001f00000018000000170000001f00000015000000140000002400000023000000120000001f0000001700000016000000230000001a00000019000000060000001d000000070000001e00000004000000210000001000000020000000220000001e000000210000000c0000000100000024000000220000002300000013000000120000000c000000210000000d000000030000002200000020000000000000001a00000023000000030000000200000022000000230000000100000000000000010000002300000024000000220000002400000011000000230000001400000013000000200000002100000004000000
+  m_BindPoses:
+  - bindPose:
+      e00: -0.45837158
+      e01: 0.8887606
+      e02: 0
+      e03: -0.030283073
+      e10: -0.8887606
+      e11: -0.45837158
+      e12: 0
+      e13: -0.030604664
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    boneLength: 3.2
+    path: chest/r_wing
+    name: r_wing
+    color: {r: 1, g: 0, b: 0, a: 1}
+    zOrder: 0
+  m_Blendshapes: []
+--- !u!43 &3743523953643650147
+Mesh:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: elf_m_all_in_one_2
+  serializedVersion: 10
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 132
+    topology: 0
+    baseVertex: 0
+    firstVertex: 0
+    vertexCount: 37
+    localAABB:
+      m_Center: {x: -0.6681218, y: 1.4184453, z: 0}
+      m_Extent: {x: 0.98, y: 1.5649998, z: 0}
+  m_Shapes:
+    vertices: []
+    shapes: []
+    channels: []
+    fullWeights: []
+  m_BindPose:
+  - e00: -0.45837158
+    e01: 0.8887606
+    e02: 0
+    e03: -0.030283073
+    e10: -0.8887606
+    e11: -0.45837158
+    e12: 0
+    e13: -0.030604664
+    e20: 0
+    e21: 0
+    e22: 1
+    e23: 0
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  m_BoneNameHashes: 
+  m_RootBoneNameHash: 0
+  m_BonesAABB:
+  - m_Min: {x: -0.16737877, y: -0.8020255, z: 0}
+    m_Max: {x: 3.3492355, y: 0.7738393, z: 0}
+  m_VariableBoneCountWeights:
+    m_Data: 
+  m_MeshCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 1
+  m_IndexFormat: 0
+  m_IndexBuffer: 1d001b001e000f000e00210007001e000800060005001d002400120011001000220011001c001e000c000e000d0021000b000a001c00090008001c001f0019001800210020000f000a0009001c001c0008001e00200010000f001c000c000b001e001b0004000400030020001d0005001b00230019001f0002000100220007001d001e0015001f001600140023001f001f00180017001f00150014002400230012001f001700160023001a00190006001d0007001e00040021001000200022001e0021000c000100240022002300130012000c0021000d0003002200200000001a002300030002002200230001000000010023002400220024001100230014001300200021000400
+  m_VertexData:
+    serializedVersion: 3
+    m_VertexCount: 37
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 12
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 24
+      format: 0
+      dimension: 4
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 1
+      offset: 0
+      format: 0
+      dimension: 2
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 2
+      offset: 0
+      format: 0
+      dimension: 4
+    - stream: 2
+      offset: 16
+      format: 10
+      dimension: 4
+    m_DataSize: 2976
+    _typelessdata: 80ae9f3ef147843f000000000000000000000000000080bf0000803f55ca7a3300000000000080bfec39b33c800aba3f000000000000000000000000000080bf0000803f63a1f53200000000000080bf297494bc800ada3f000000000000000000000000000080bf0000803ff8e101b300000000000080bf8a2884be92bd0b40000000000000000000000000000080bf0000803fc039213300000000000080bf268f16bf16a92d40000000000000000000000000000080bf0000803f9eb4743300000000000080bf784775bfc4f03e40000000000000000000000000000080bf0000803f6849deb200000000000080bf8df57cbfc4f03e40000000000000000000000000000080bf0000803f930caeb400000000000080bfdb2886bf68613c40000000000000000000000000000080bf0000803fb159ec3300000000000080bf9347abbfc4f03e40000000000000000000000000000080bf0000803f6bb6913300000000000080bf9347cbbfc4f03e40000000000000000000000000000080bf0000803fe52894b400000000000080bf4c66d0bf91bd3b40000000000000000000000000000080bf0000803f34f7c7b400000000000080bfa8f5d2bfa56b3340000000000000000000000000000080bf0000803f77dde43300000000000080bfa8f5d2bfc4f01e40000000000000000000000000000080bf0000803f347249b300000000000080bf4c66d0bf40050d40000000000000000000000000000080bf0000803f030b9f3300000000000080bf8970c7bf21800140000000000000000000000000000080bf0000803f3a709d3400000000000080bfc67abebf57aeea3f000000000000000000000000000080bf0000803fa64b243300000000000080bf0485b5bf7633d63f000000000000000000000000000080bf0000803f14eb00b300000000000080bf6014b8bff147843f000000000000000000000000000080bf0000803f1bb035b300000000000080bf9d1e8fbf1f9a1f3f000000000000000000000000000080bf0000803fc59047b300000000000080bff35b23bf5260bf3d000000000000000000000000000080bf0000803ffd26c1b200000000000080bfdce0a2bef688d9bc000000000000000000000000000080bf0000803fad4f773100000000000080bfcd6f0dbe661216be000000000000000000000000000080bf0000803fffc7a73200000000000080bf142ef63a661216be000000000000000000000000000080bf0000803fbec8c2b100000000000080bf6620e53d66bec5bd000000000000000000000000000080bf0000803fd21c64b200000000000080bfd700303e8f6a963d000000000000000000000000000080bf0000803fab6452b200000000000080bf5752903ed7cdd83e000000000000000000000000000080bf0000803f3fee953000000000000080bf80ae9f3e14c33b3f000000000000000000000000000080bf0000803f955352b300000000000080bf4feb45bfed4c3640000000000000000000000000000080bf0000803f143a413400000000000080bf5199bcbfb7713640000000000000000000000000000080bf0000803ffea58fb300000000000080bf831e79bfadc43940000000000000000000000000000080bf0000803f1d0a163300000000000080bff66e8fbfd3242e40000000000000000000000000000080bf0000803faaa2b23300000000000080bfecf99abca420393d000000000000000000000000000080bf0000803f8030493200000000000080bf51d482bff893f83f000000000000000000000000000080bf0000803f375458b200000000000080bf73ff9fbf04cd0f40000000000000000000000000000080bf0000803f864f00b300000000000080bfbde019bf3bb1bd3f000000000000000000000000000080bf0000803f63e4d2b100000000000080bf7bd3a0be0538233f000000000000000000000000000080bf0000803fa73c0d3100000000000080bf52da38bf854a783f000000000000000000000000000080bf0000803f87cb11b300000000000080bf0000000000000000347e6d3e8169c13e347e503e8169d63e347e4c3e81e9e23e347e343e81e9fa3e347e133ec0b40a3f68fcdc3dc074113f68fcd63dc074113f68fcca3dc074103f68fc903dc074113fd0f83d3dc074113fd0f82d3dc034103fd0f8253dc0f40c3fd0f8253dc0f4043fd0f82d3d81e9fb3ed0f8493d81e9f23ed0f8653d8169e93e68fc803d8169e13ed0f8793d8169c13e68fcbc3d81e9ac3e347e0e3e8169923e347e2e3e81698c3e347e403e8169863e347e4e3e8169863e347e593e81e9883e347e5f3e8169913e347e6a3e81e9a23e347e6d3e8169b23e34fe003ec0140e3f5fd96b3d1f230e3f68fcd93d876f0f3fde7ebc3d16e50a3fd2694c3eedff8f3e8030d03d34d7ee3e1b9da23d9215fe3e5532123ea2d6d73ed1e42e3e589ead3ed718063ef53bbe3e00000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f000000000000000000000000000000000000000000000000000000000000803f00000000000000000000000000000000000000000000000000000000
+  m_CompressedMesh:
+    m_Vertices:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UV:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Normals:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Tangents:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Weights:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_NormalSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_TangentSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_FloatColors:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_BoneIndices:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Triangles:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UVInfo: 0
+  m_LocalAABB:
+    m_Center: {x: -0.6681218, y: 1.4184453, z: 0}
+    m_Extent: {x: 0.98, y: 1.5649998, z: 0}
+  m_MeshUsageFlags: 0
+  m_BakedConvexCollisionMesh: 
+  m_BakedTriangleCollisionMesh: 
+  m_MeshMetrics[0]: 1
+  m_MeshMetrics[1]: 1
+  m_MeshOptimizationFlags: 1
+  m_StreamData:
+    offset: 0
+    size: 0
+    path: 

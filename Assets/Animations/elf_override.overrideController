@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: elf_override
+  m_Controller: {fileID: 9100000, guid: 6e3f09c4ae9ccc04aa2b5a37e967f297, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 0ece15c0b6d68bd48b20e42c18a7ce83, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: b84754d694c5e6c4f8aa7a87cb9df412, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 8379d1251cde92542b3272dfc0e47758, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: c3159e1ed6ab5b74b9d7b43d7a639b1c, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: bf968f0d783b32c4688eb3f6481174a2, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: c0faa91f4eaa7a0438aa34d03f8d64db, type: 2}
