@@ -281,7 +281,8 @@ PrefabInstance:
       propertyPath: textureDir
       value: pairOfElf
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 114000012931503730, guid: 18e5bd51a93d147418ebde96080df049, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 18e5bd51a93d147418ebde96080df049, type: 3}
 --- !u!4 &636949778 stripped
 Transform:
@@ -543,6 +544,12 @@ Mesh:
     offset: 0
     size: 0
     path: 
+--- !u!95 &896161527 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 560477867, guid: 47a728d2e50de1440a44a6c4cabff467,
+    type: 3}
+  m_PrefabInstance: {fileID: 6724071222342411886}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1405393787
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -619,6 +626,59 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c11a1b8316f425e469028acee630d862, type: 3}
+--- !u!1 &1421306327 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1000012701206372, guid: 18e5bd51a93d147418ebde96080df049,
+    type: 3}
+  m_PrefabInstance: {fileID: 636949777}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1421306328
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1421306327}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 443a1154045e6f4409eddc783611ba9c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  animators:
+  - {fileID: 896161527}
+  - {fileID: 1542980825}
+  stateParamName: state
+  activateState: 1
+  deactivateState: 2
+--- !u!114 &1421306329
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1421306327}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4328c63bda30e241bc4ffdf76efb6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  storageType: 0
+  trackerDataFileObject: {fileID: 102900000, guid: cdb84875ae229d74c925e9a46354d211,
+    type: 3}
+  trackerDataFileName: 
+  trackableId: 
+  trackableName: 
+  textureDir: 
+  targetWidth: 0
+  targetHeight: 0
+  childRoot: {fileID: 2114980140}
+  trackableAnimator: {fileID: 1421306328}
+--- !u!95 &1542980825 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 507707405, guid: 8729bca42b7114144a7bb277e6fceb63,
+    type: 3}
+  m_PrefabInstance: {fileID: 3031724710397807582}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1888401607
 GameObject:
   m_ObjectHideFlags: 0
@@ -630,7 +690,7 @@ GameObject:
   - component: {fileID: 1888401609}
   - component: {fileID: 1888401608}
   m_Layer: 0
-  m_Name: GameObject
+  m_Name: TrackController
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -645,7 +705,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1888401607}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 47e980419c735b546a265de958733297, type: 3}
+  m_Script: {fileID: 11500000, guid: 18ab61b00e7fe7943ada3491ffd65ee6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!4 &1888401609
@@ -704,6 +764,10 @@ PrefabInstance:
     - target: {fileID: 421690884, guid: 8729bca42b7114144a7bb277e6fceb63, type: 3}
       propertyPath: m_Mesh
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 507707405, guid: 8729bca42b7114144a7bb277e6fceb63, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 876825682, guid: 8729bca42b7114144a7bb277e6fceb63, type: 3}
       propertyPath: m_Mesh
@@ -823,6 +887,14 @@ PrefabInstance:
     - target: {fileID: 420065529, guid: 47a728d2e50de1440a44a6c4cabff467, type: 3}
       propertyPath: m_Mesh
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 560477867, guid: 47a728d2e50de1440a44a6c4cabff467, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 560477867, guid: 47a728d2e50de1440a44a6c4cabff467, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 686714234, guid: 47a728d2e50de1440a44a6c4cabff467, type: 3}
       propertyPath: m_LocalRotation.z

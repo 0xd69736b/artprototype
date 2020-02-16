@@ -166,6 +166,9 @@
     <Compile Include="Assets\MaxstARSamples\Scripts\SceneStackManager.cs" />
     <Compile Include="Assets\MaxstARSamples\Scripts\SingleTon.cs" />
     <Compile Include="Assets\MaxstARSamples\Scripts\VideoTrackerSample.cs" />
+    <Compile Include="Assets\Scripts\CustomImageTrackableBehaviour.cs" />
+    <Compile Include="Assets\Scripts\CustomImageTrackerController.cs" />
+    <Compile Include="Assets\Scripts\TrackableAnimatorController.cs" />
     <None Include="Assets\Resources\MaxstAR\Shader\Yuv420Background.shader" />
     <None Include="Assets\Resources\MaxstAR\Shader\Yuv420NonRG16Background.shader" />
     <None Include="Assets\Resources\MaxstAR\Shader\Yuv420_888Background.shader" />
