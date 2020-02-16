@@ -1,2 +1,10 @@
 /Library
 /Temp
+/.vs/ArtPrototype/DesignTimeBuild/.dtbcache
+/.vs/ArtPrototype/v15/.suo
+/.vs/ArtPrototype/v15/Server/sqlite3/db.lock
+/.vs/ArtPrototype/v15/Server/sqlite3/storage.ide
+/.vs/ArtPrototype/v15/Server/sqlite3/storage.ide-shm
+/.vs/ArtPrototype/v15/Server/sqlite3/storage.ide-wal
+/Builds
+/obj
