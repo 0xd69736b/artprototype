@@ -20,17 +20,24 @@ public class TrackableAnimatorController : MonoBehaviour
 
     public void Activate()
     {
-        for (int i = 0; i < animators.Length; ++i)
-        {
-            animators[i].SetInteger(stateHash, activateState);
-        }
+        SetAnimatorsIntParam(stateHash, activateState);
     }
 
     public void Deactivate()
     {
+        SetAnimatorsIntParam(stateHash, deactivateState);
+    }
+
+    public void Activate(int stateValue)
+    {
+        SetAnimatorsIntParam(stateHash, stateValue);
+    }
+
+    private void SetAnimatorsIntParam(int paramHash, int value)
+    {
         for (int i = 0; i < animators.Length; ++i)
         {
-            animators[i].SetInteger(stateHash, deactivateState);
+            animators[i].SetInteger(paramHash, value);
         }
     }
 
