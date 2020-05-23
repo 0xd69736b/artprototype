@@ -1,4 +1,4 @@
-Open Source Software Notice (MAXST AR SDK 4.1.4)
+Open Source Software Notice (MAXST AR SDK 5.0.1)
 ==================================================================================
 
 Zxing
