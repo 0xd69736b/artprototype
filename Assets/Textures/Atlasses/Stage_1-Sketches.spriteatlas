@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Stage_1-Sketches
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 3
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 2
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 1
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 1
+      enableTightPacking: 1
+    variantMultiplier: 1
+    packables:
+    - {fileID: 2800000, guid: 8094233b7e13cc846adbd67d5beb1d72, type: 3}
+    - {fileID: 2800000, guid: 52f4309c97686924d81492e68a530814, type: 3}
+    - {fileID: 2800000, guid: e5fa8498b0696ee48ab009d811b8fb5a, type: 3}
+    - {fileID: 2800000, guid: 5a9e981927c19a54ba0e18b9ff9f2692, type: 3}
+    - {fileID: 2800000, guid: 2d0a3163fbe9b574ab09b33eeb64abfa, type: 3}
+    - {fileID: 2800000, guid: 049e4040f6106ec4e884e589eccb80d8, type: 3}
+    - {fileID: 2800000, guid: 69f927b6fe403cf4889bb9d2f2499629, type: 3}
+    - {fileID: 2800000, guid: de55027d774bad744bc460c3e2ce5596, type: 3}
+    - {fileID: 2800000, guid: 88b677aa330074f43ad6f59a502e82d6, type: 3}
+    - {fileID: 2800000, guid: d01bdf52470485142b5bc41791d37d59, type: 3}
+    - {fileID: 2800000, guid: 3028c76fb528ec943a0e54c064fadf68, type: 3}
+    - {fileID: 2800000, guid: 1e56231a8259c6342876345c2db6eae6, type: 3}
+    - {fileID: 2800000, guid: 2460eee7efda1924ea590660dc80c99e, type: 3}
+    - {fileID: 2800000, guid: 04d1086cb397d344ebadf2091ca7ab62, type: 3}
+    - {fileID: 2800000, guid: ad8fc3f477a07e64591f87d2298f3ba9, type: 3}
+    - {fileID: 2800000, guid: 2b1b314a916723c42880dee27a8e4be1, type: 3}
+    - {fileID: 2800000, guid: f7a9d103eea55014d882d17bcaf7bf2a, type: 3}
+    - {fileID: 2800000, guid: e6424187f5fd4fc428655de7ba3a797d, type: 3}
+    totalSpriteSurfaceArea: 712741
+    bindAsDefault: 1
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 049e4040f6106ec4e884e589eccb80d8, type: 3}
+  - {fileID: 21300000, guid: d01bdf52470485142b5bc41791d37d59, type: 3}
+  - {fileID: 21300000, guid: f7a9d103eea55014d882d17bcaf7bf2a, type: 3}
+  - {fileID: 21300000, guid: 2d0a3163fbe9b574ab09b33eeb64abfa, type: 3}
+  - {fileID: 21300000, guid: ad8fc3f477a07e64591f87d2298f3ba9, type: 3}
+  - {fileID: 21300000, guid: 69f927b6fe403cf4889bb9d2f2499629, type: 3}
+  - {fileID: 21300000, guid: e6424187f5fd4fc428655de7ba3a797d, type: 3}
+  - {fileID: 21300000, guid: 2460eee7efda1924ea590660dc80c99e, type: 3}
+  - {fileID: 21300000, guid: e5fa8498b0696ee48ab009d811b8fb5a, type: 3}
+  - {fileID: 21300000, guid: 5a9e981927c19a54ba0e18b9ff9f2692, type: 3}
+  - {fileID: 21300000, guid: 1e56231a8259c6342876345c2db6eae6, type: 3}
+  - {fileID: 21300000, guid: 2b1b314a916723c42880dee27a8e4be1, type: 3}
+  - {fileID: 21300000, guid: 88b677aa330074f43ad6f59a502e82d6, type: 3}
+  - {fileID: 21300000, guid: 8094233b7e13cc846adbd67d5beb1d72, type: 3}
+  - {fileID: 21300000, guid: 04d1086cb397d344ebadf2091ca7ab62, type: 3}
+  - {fileID: 21300000, guid: 52f4309c97686924d81492e68a530814, type: 3}
+  - {fileID: 21300000, guid: de55027d774bad744bc460c3e2ce5596, type: 3}
+  - {fileID: 21300000, guid: 3028c76fb528ec943a0e54c064fadf68, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - 6
+  - 10
+  - 17
+  - 5
+  - 15
+  - 7
+  - 18
+  - 13
+  - 3
+  - 4
+  - 12
+  - 16
+  - 9
+  - 1
+  - 14
+  - 2
+  - 8
+  - 11
+  m_Tag: Stage_1-Sketches
+  m_IsVariant: 0
