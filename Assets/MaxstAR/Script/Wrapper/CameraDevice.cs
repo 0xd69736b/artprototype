@@ -420,6 +420,11 @@ namespace maxstAR
             return NativeAPI.maxst_CameraDevice_checkCameraMove(image.GetImageCptr());
         }
 
+        public void SetFusionEnable()
+        {
+            NativeAPI.maxst_CameraDevice_setFusionEnable();
+        }
+
         public void SetARCoreTexture()
         {
             NativeAPI.maxst_CameraDevice_setARCoreTexture();

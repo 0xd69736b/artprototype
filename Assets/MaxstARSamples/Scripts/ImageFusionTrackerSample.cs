@@ -51,7 +51,9 @@ public class ImageFusionTrackerSample : ARBehaviour
         if(TrackerManager.GetInstance().IsFusionSupported())
         {
             CameraDevice.GetInstance().SetARCoreTexture();
-            TrackerManager.GetInstance().StartTracker(TrackerManager.TRACKER_TYPE_IMAGE_FUSION);
+			CameraDevice.GetInstance().SetFusionEnable();
+			CameraDevice.GetInstance().Start();
+			TrackerManager.GetInstance().StartTracker(TrackerManager.TRACKER_TYPE_IMAGE_FUSION);
             AddTrackerData();
         }
         else
@@ -138,6 +140,7 @@ public class ImageFusionTrackerSample : ARBehaviour
 	{
 		if (pause)
 		{
+			CameraDevice.GetInstance().Stop();
 			TrackerManager.GetInstance().StopTracker();
 		}
 		else
@@ -145,7 +148,9 @@ public class ImageFusionTrackerSample : ARBehaviour
             if (TrackerManager.GetInstance().IsFusionSupported())
             {
                 CameraDevice.GetInstance().SetARCoreTexture();
-                TrackerManager.GetInstance().StartTracker(TrackerManager.TRACKER_TYPE_IMAGE_FUSION);
+				CameraDevice.GetInstance().SetFusionEnable();
+				CameraDevice.GetInstance().Start();
+				TrackerManager.GetInstance().StartTracker(TrackerManager.TRACKER_TYPE_IMAGE_FUSION);
                 AddTrackerData();
             }
 			else
@@ -158,6 +163,7 @@ public class ImageFusionTrackerSample : ARBehaviour
 	void OnDestroy()
 	{
 		imageTrackablesMap.Clear();
+		CameraDevice.GetInstance().Stop();
 		TrackerManager.GetInstance().SetTrackingOption(TrackerManager.TrackingOption.NORMAL_TRACKING);
 		TrackerManager.GetInstance().StopTracker();
 		TrackerManager.GetInstance().DestroyTracker();

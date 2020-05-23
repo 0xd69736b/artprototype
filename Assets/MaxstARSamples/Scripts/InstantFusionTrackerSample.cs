@@ -59,6 +59,8 @@ public class InstantFusionTrackerSample : ARBehaviour
         if (TrackerManager.GetInstance().IsFusionSupported())
         {
             CameraDevice.GetInstance().SetARCoreTexture();
+			CameraDevice.GetInstance().SetFusionEnable();
+			CameraDevice.GetInstance().Start();
             TrackerManager.GetInstance().StartTracker(TrackerManager.TRACKER_TYPE_INSTANT_FUSION);
         }
         else
@@ -156,6 +158,8 @@ public class InstantFusionTrackerSample : ARBehaviour
             if (TrackerManager.GetInstance().IsFusionSupported())
             {
                 CameraDevice.GetInstance().SetARCoreTexture();
+				CameraDevice.GetInstance().SetFusionEnable();
+				CameraDevice.GetInstance().Start();
                 TrackerManager.GetInstance().StartTracker(TrackerManager.TRACKER_TYPE_INSTANT_FUSION);
             }
             else
@@ -167,6 +171,7 @@ public class InstantFusionTrackerSample : ARBehaviour
 
 	void OnDestroy()
 	{
+        CameraDevice.GetInstance().Stop();
 		TrackerManager.GetInstance().StopTracker();
 		TrackerManager.GetInstance().DestroyTracker();
 	}

@@ -53,6 +53,8 @@ public class MarkerFusionTrackerSample : ARBehaviour
         if(TrackerManager.GetInstance().IsFusionSupported())
         {
             CameraDevice.GetInstance().SetARCoreTexture();
+			CameraDevice.GetInstance().SetFusionEnable();
+			CameraDevice.GetInstance().Start();
             TrackerManager.GetInstance().StartTracker(TrackerManager.TRACKER_TYPE_MARKER_FUSION);
             AddTrackerData();
         }
@@ -164,6 +166,8 @@ public class MarkerFusionTrackerSample : ARBehaviour
             if (TrackerManager.GetInstance().IsFusionSupported())
             {
                 CameraDevice.GetInstance().SetARCoreTexture();
+				CameraDevice.GetInstance().SetFusionEnable();
+				CameraDevice.GetInstance().Start();
                 TrackerManager.GetInstance().StartTracker(TrackerManager.TRACKER_TYPE_MARKER_FUSION);
                 AddTrackerData();
             }
@@ -177,6 +181,7 @@ public class MarkerFusionTrackerSample : ARBehaviour
 	void OnDestroy()
 	{
 		markerTrackableMap.Clear();
+        CameraDevice.GetInstance().Stop();
 		TrackerManager.GetInstance().StopTracker();
 		TrackerManager.GetInstance().DestroyTracker();
 	}

@@ -90,6 +90,8 @@ public class QrCodeFusionTrackerSample : ARBehaviour
         if (TrackerManager.GetInstance().IsFusionSupported())
         {
             CameraDevice.GetInstance().SetARCoreTexture();
+            CameraDevice.GetInstance().SetFusionEnable();
+            CameraDevice.GetInstance().Start();
             TrackerManager.GetInstance().StartTracker(TrackerManager.TRACKER_TYPE_QR_FUSION);
             AddTrackerData();
         }
@@ -217,6 +219,8 @@ public class QrCodeFusionTrackerSample : ARBehaviour
             if (TrackerManager.GetInstance().IsFusionSupported())
             {
                 CameraDevice.GetInstance().SetARCoreTexture();
+				CameraDevice.GetInstance().SetFusionEnable();
+				CameraDevice.GetInstance().Start();
                 TrackerManager.GetInstance().StartTracker(TrackerManager.TRACKER_TYPE_QR_FUSION);
                 AddTrackerData();
             }
@@ -230,6 +234,7 @@ public class QrCodeFusionTrackerSample : ARBehaviour
 	void OnDestroy()
     {
         QrCodeTrackablesMap.Clear();
+        CameraDevice.GetInstance().Stop();
 		TrackerManager.GetInstance().StopTracker();
 		TrackerManager.GetInstance().DestroyTracker();
 

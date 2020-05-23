@@ -105,6 +105,9 @@ namespace maxstAR
 
         [DllImport(MaxstARLibName)]
         public static extern void maxst_CameraDevice_setARCoreTexture();
+
+        [DllImport(MaxstARLibName)]
+        public static extern void maxst_CameraDevice_setFusionEnable();
         #endregion
 
         #region -- TrackerManager settings
