@@ -13,9 +13,12 @@ public class NotSimpleMover : MonoBehaviour
     [SerializeField]
     private float distThresh;
 
+    [SerializeField] private AnimationCurve moveShiftCurve;
+
     private Transform cachedTr;
     private Coroutine moveRoutine;
     private bool isMoving;
+    private float totalDistSqr;
 
     private void Awake()
     {
@@ -24,6 +27,8 @@ public class NotSimpleMover : MonoBehaviour
 
     private void Start()
     {
+        //totalDistSqr = (endpoint.position - cachedTr.position).sqrMagnitude - distThresh;
+        totalDistSqr = endpoint.position.x - cachedTr.position.x - distThresh;
         StartMovement();
     }
 
@@ -34,12 +39,19 @@ public class NotSimpleMover : MonoBehaviour
 
         while (shouldMove)
         {
-            cachedTr.position = Vector3.MoveTowards(cachedTr.position, endpoint.position, velocity * Time.deltaTime);
+            float distToEnd = endpoint.position.x - cachedTr.position.x;
 
-            if ((endpoint.position - cachedTr.position).sqrMagnitude < distThresh)
+            if (distToEnd < distThresh)
             {
                 shouldMove = false;
+                yield return null;
             }
+
+            //Vector3 dir = (endpoint.position - cachedTr.position).normalized;
+            Vector3 dir = Vector3.right;
+            Vector3 dirShift = Vector3.up * moveShiftCurve.Evaluate(1 - distToEnd/ totalDistSqr);
+            dir += dirShift;
+            cachedTr.position += dir * velocity * Time.deltaTime;
 
             yield return null;
         }

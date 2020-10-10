@@ -1,4 +1,5 @@
-﻿using System.Collections;
+﻿using System;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -16,16 +17,24 @@ public class SimpleMover : MonoBehaviour
     private Transform cachedTr;
     private Coroutine moveRoutine;
     private bool isMoving;
+    private Vector3 startPoint;
 
     private void Awake()
     {
         cachedTr = transform;
+        startPoint = cachedTr.position;
     }
 
-    private void Start()
+    private void OnEnable()
     {
-        StartMovement();
+        Activate();
     }
+
+    private void OnDisable()
+    {
+        Deactivate();
+    }
+
 
     private IEnumerator Movement()
     {
@@ -63,6 +72,17 @@ public class SimpleMover : MonoBehaviour
             StopCoroutine(moveRoutine);
 
         isMoving = false;
+    }
+
+    private void Activate()
+    {
+        StartMovement();
+    }
+
+    private void Deactivate()
+    {
+        StopMovement();
+        cachedTr.position = startPoint;
     }
 
 
