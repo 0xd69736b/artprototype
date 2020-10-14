@@ -15,10 +15,13 @@ public class Mover : MonoBehaviour
 
     private Transform cachedTr;
     private Vector3 velocity;
+    private bool paused;
+
 
     private void Awake()
     {
         cachedTr = transform;
+        paused = false;
     }
 
     private void Start()
@@ -28,6 +31,9 @@ public class Mover : MonoBehaviour
 
     private void Update()
     {
+        if(paused)
+            return;
+
         Move(Time.deltaTime);
     }
 
@@ -48,5 +54,15 @@ public class Mover : MonoBehaviour
         float scale = Random.Range(scaleRange.x, scaleRange.y);
         cachedTr.position = new Vector3(startX, start.position.y, start.position.z);
         cachedTr.localScale = Vector3.one * scale;
+    }
+
+    public void Pause()
+    {
+        paused = true;
+    }
+
+    public void Resume()
+    {
+        paused = false;
     }
 }

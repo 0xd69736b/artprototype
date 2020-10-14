@@ -18,22 +18,32 @@ public class SimpleMover : MonoBehaviour
     private Coroutine moveRoutine;
     private bool isMoving;
     private Vector3 startPoint;
+    private bool paused;
+    private bool activated;
+
+    private Action onMoveFinished;
+    public void SetOnMoveFinishedCallback(Action callback)
+    {
+        onMoveFinished = callback;
+    }
 
     private void Awake()
     {
         cachedTr = transform;
         startPoint = cachedTr.position;
+        paused = false;
+        activated = false;
     }
 
-    private void OnEnable()
-    {
-        Activate();
-    }
+    //private void OnEnable()
+    //{
+    //    Activate();
+    //}
 
-    private void OnDisable()
-    {
-        Deactivate();
-    }
+    //private void OnDisable()
+    //{
+    //    Deactivate();
+    //}
 
 
     private IEnumerator Movement()
@@ -44,6 +54,9 @@ public class SimpleMover : MonoBehaviour
 
         while (shouldMove)
         {
+            if (paused)
+                yield return null;
+
             cachedTr.position = Vector3.MoveTowards(cachedTr.position, endPos, velocity * Time.deltaTime);
 
             if ((endpoint.position - cachedTr.position).sqrMagnitude < distThresh)
@@ -55,6 +68,7 @@ public class SimpleMover : MonoBehaviour
         }
 
         isMoving = false;
+        onMoveFinished?.Invoke();
     }
 
     public void StartMovement()
@@ -74,17 +88,29 @@ public class SimpleMover : MonoBehaviour
         isMoving = false;
     }
 
-    private void Activate()
+    public void Activate()
     {
+        activated = true;
         StartMovement();
     }
 
-    private void Deactivate()
+    public void Deactivate()
     {
+        activated = false;
         StopMovement();
         cachedTr.position = startPoint;
     }
 
+    public void Pause()
+    {
+        paused = true;
+    }
 
+    public void Resume()
+    {
+        paused = false;
+        if (!activated)
+            Activate();
+    }
 
 }

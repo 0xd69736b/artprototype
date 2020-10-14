@@ -45,6 +45,7 @@ SpriteRenderer:
   m_MotionVectors: 1
   m_LightProbeUsage: 1
   m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -125,6 +126,7 @@ SpriteRenderer:
   m_MotionVectors: 1
   m_LightProbeUsage: 1
   m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -205,6 +207,7 @@ SpriteRenderer:
   m_MotionVectors: 1
   m_LightProbeUsage: 1
   m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -251,6 +254,8 @@ GameObject:
   - component: {fileID: 1667241686460064706}
   - component: {fileID: 1667241686460064717}
   - component: {fileID: 1667241686460064716}
+  - component: {fileID: 5934517710832735527}
+  - component: {fileID: 6460137775673796296}
   m_Layer: 0
   m_Name: Human behind cloud
   m_TagString: Untagged
@@ -311,3 +316,30 @@ MonoBehaviour:
   stateParamName: state
   activateState: 1
   deactivateState: 0
+--- !u!114 &5934517710832735527
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1667241686460064719}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5db46679a67f384f8af7d6d81ec2556, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  control: {fileID: 6460137775673796296}
+  trackableAnimator: {fileID: 1667241686460064716}
+--- !u!114 &6460137775673796296
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1667241686460064719}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecd97816bdfa4fd4db2aa7b735cff891, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  animator: {fileID: 1667241686460064717}

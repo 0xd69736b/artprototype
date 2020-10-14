@@ -1,5 +1,18 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!114 &8608745054873426692
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4090841957533452279}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecd97816bdfa4fd4db2aa7b735cff891, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  animator: {fileID: 7319796560675398043}
 --- !u!1 &4090841958630799474
 GameObject:
   m_ObjectHideFlags: 0
@@ -10,6 +23,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4090841958630799475}
   - component: {fileID: 4090841958630799472}
+  - component: {fileID: 5218216328174225433}
   m_Layer: 0
   m_Name: elfs
   m_TagString: Untagged
@@ -25,7 +39,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4090841958630799474}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 13}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
   - {fileID: 4090841957533452276}
@@ -51,6 +65,35 @@ MonoBehaviour:
   stateParamName: state
   activateState: 1
   deactivateState: 0
+--- !u!114 &5218216328174225433
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4090841958630799474}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17f8c6dde58996e4db3f2e9b90e53d29, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  controls:
+  - {fileID: 8608745054873426692}
+  - {fileID: 4905358559470956227}
+  trackableAnimator: {fileID: 4090841958630799472}
+--- !u!114 &4905358559470956227
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8330938647783974252}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecd97816bdfa4fd4db2aa7b735cff891, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  animator: {fileID: 1357640233929783949}
 --- !u!1001 &1357640234303142528
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -208,6 +251,12 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8729bca42b7114144a7bb277e6fceb63, type: 3}
+--- !u!1 &8330938647783974252 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7010484034179833836, guid: 8729bca42b7114144a7bb277e6fceb63,
+    type: 3}
+  m_PrefabInstance: {fileID: 1357640234303142528}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &8330938647783974255 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7010484034179833839, guid: 8729bca42b7114144a7bb277e6fceb63,
@@ -417,6 +466,12 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 47a728d2e50de1440a44a6c4cabff467, type: 3}
+--- !u!1 &4090841957533452279 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6724071221824934087, guid: 47a728d2e50de1440a44a6c4cabff467,
+    type: 3}
+  m_PrefabInstance: {fileID: 7319796560123320112}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &4090841957533452276 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6724071221824934084, guid: 47a728d2e50de1440a44a6c4cabff467,

@@ -12,24 +12,23 @@ public class ANimatorActivator : MonoBehaviour
 
     private int switcherHash;
     private Coroutine actionWithDelayRoutine;
-
+    private bool activated;
 
     private void Awake()
     {
         switcherHash = Animator.StringToHash(stateSwitcherName);
+        activated = false;
     }
 
-    private void OnEnable()
-    {
-        actionWithDelayRoutine = StartCoroutine(DoActionWithDelay(delayBeforeActivation, Activate));
-    }
+    //private void OnEnable()
+    //{
+    //    DoActivation();
+    //}
 
-    private void OnDisable()
-    {
-        if(actionWithDelayRoutine != null)
-            StopCoroutine(actionWithDelayRoutine);
-        Deactivate();
-    }
+    //private void OnDisable()
+    //{
+    //    DoDeactivation();
+    //}
 
     private IEnumerator DoActionWithDelay(float delay, Action action)
     {
@@ -46,5 +45,22 @@ public class ANimatorActivator : MonoBehaviour
     private void Deactivate()
     {
         anim.SetInteger(switcherHash, deactState);
+    }
+
+    public void DoActivation()
+    {
+        if(activated)
+            return;
+
+        activated = true;
+        actionWithDelayRoutine = StartCoroutine(DoActionWithDelay(delayBeforeActivation, Activate));
+    }
+
+    public void DoDeactivation()
+    {
+        activated = false;
+        if (actionWithDelayRoutine != null)
+            StopCoroutine(actionWithDelayRoutine);
+        Deactivate();
     }
 }
