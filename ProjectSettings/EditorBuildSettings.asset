@@ -14,4 +14,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Stage_1-Sketches.unity
     guid: 46a34f3aec9634442aaa8cfefbd8d33d
+  - enabled: 1
+    path: Assets/Scenes/Stage_2-Animations.unity
+    guid: e961f8c2ff055a44f92061306eba3ea9
   m_configObjects: {}
