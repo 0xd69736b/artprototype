@@ -9,6 +9,11 @@ public class AnimatorControl : MonoBehaviour
 
     private float normalSpeed;
 
+    public Animator Animator
+    {
+        get { return animator; }
+    }
+
     public void Init()
     {
         normalSpeed = animator.speed;

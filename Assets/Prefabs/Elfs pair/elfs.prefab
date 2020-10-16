@@ -63,7 +63,7 @@ MonoBehaviour:
   - {fileID: 7319796560675398043}
   - {fileID: 1357640233929783949}
   stateParamName: state
-  activateState: 1
+  activateState: 2
   deactivateState: 0
 --- !u!114 &5218216328174225433
 MonoBehaviour:

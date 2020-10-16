@@ -16,10 +16,12 @@ public class ElfsPair : ArObject
     {
         gameObject.SetActive(true);
         ResumeControls();
+        trackableAnimator.Activate();
     }
 
     public override void Hide()
     {
+        trackableAnimator.Deactivate();
         PauseControls();
         gameObject.SetActive(false);
     }

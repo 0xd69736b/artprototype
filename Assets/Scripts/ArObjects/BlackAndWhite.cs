@@ -12,6 +12,7 @@ public class BlackAndWhite : ArObject
     private int movesFinished;
     private int totalMovers;
 
+    [ContextMenu("Init")]
     public override void Init()
     {
         movesFinished = 0;
@@ -30,6 +31,7 @@ public class BlackAndWhite : ArObject
         InitControls();
     }
 
+    [ContextMenu("Show")]
     public override void Show()
     {
         gameObject.SetActive(true);
@@ -51,6 +53,7 @@ public class BlackAndWhite : ArObject
         }
     }
 
+    [ContextMenu("Hide")]
     public override void Hide()
     {
         PauseControls();

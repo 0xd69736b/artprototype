@@ -18,11 +18,13 @@ public class TrackableAnimatorController : MonoBehaviour
         stateHash = Animator.StringToHash(stateParamName);
     }
 
+    [ContextMenu("Activate")]
     public void Activate()
     {
         SetAnimatorsIntParam(stateHash, activateState);
     }
 
+    [ContextMenu("Deactivate")]
     public void Deactivate()
     {
         SetAnimatorsIntParam(stateHash, deactivateState);
