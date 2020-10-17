@@ -1,6 +1,9 @@
-﻿using System.Collections;
+﻿using System;
+using System.Collections;
 using System.Collections.Generic;
+using System.Security.AccessControl;
 using UnityEngine;
+using Random = UnityEngine.Random;
 
 public class Mover : MonoBehaviour
 {
@@ -17,6 +20,9 @@ public class Mover : MonoBehaviour
     private Vector3 velocity;
     private bool paused;
 
+    private Bounds dropBounds;
+    private float lowBound;
+
 
     private void Awake()
     {
@@ -26,6 +32,7 @@ public class Mover : MonoBehaviour
 
     private void Start()
     {
+        SetupBounds();
         PrepareForMove();
     }
 
@@ -39,8 +46,8 @@ public class Mover : MonoBehaviour
 
     private void Move(float delta)
     {
-        cachedTr.Translate(velocity * delta);
-        if(cachedTr.position.y < end.position.y)
+        cachedTr.localPosition += velocity * delta;
+        if(cachedTr.localPosition.y < lowBound)
         {
             PrepareForMove();
         }
@@ -50,9 +57,9 @@ public class Mover : MonoBehaviour
     {
         float speedValue = Random.Range(speedRange.x, speedRange.y);
         velocity = Vector3.down * speedValue;
-        float startX = Random.Range(lBorder.position.x, rBorder.position.x);
+        float startX = Random.Range(dropBounds.min.x, dropBounds.max.x);
         float scale = Random.Range(scaleRange.x, scaleRange.y);
-        cachedTr.position = new Vector3(startX, start.position.y, start.position.z);
+        cachedTr.localPosition = new Vector3(startX, 0, 0);
         cachedTr.localScale = Vector3.one * scale;
     }
 
@@ -64,5 +71,20 @@ public class Mover : MonoBehaviour
     public void Resume()
     {
         paused = false;
+    }
+
+    private void SetupBounds()
+    {
+        dropBounds.Encapsulate(start.localPosition);
+        dropBounds.Encapsulate(end.localPosition);
+        dropBounds.Encapsulate(lBorder.localPosition);
+        dropBounds.Encapsulate(rBorder.localPosition);
+        lowBound = -dropBounds.size.y;
+    }
+
+    private void OnDrawGizmosSelected()
+    {
+        Gizmos.color = Color.red;
+        Gizmos.DrawWireCube(dropBounds.center, dropBounds.size);
     }
 }
