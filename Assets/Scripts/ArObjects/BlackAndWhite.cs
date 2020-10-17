@@ -91,6 +91,8 @@ public class BlackAndWhite : ArObject
         ++movesFinished;
         if (movesFinished >= totalMovers)
         {
+            movesFinished = 0;
+
             for (int i = 0; i < moveOnDistances.Length; ++i)
             {
                 moveOnDistances[i].Deactivate();
@@ -108,6 +110,8 @@ public class BlackAndWhite : ArObject
                 aNimatorActivators[i].DoDeactivation();
                 aNimatorActivators[i].DoActivation();
             }
+
+            
         }
     }
 

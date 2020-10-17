@@ -50,16 +50,17 @@ public class SimpleMover : MonoBehaviour
     {
         yield return new WaitForSeconds(delayBeforeMove);
         bool shouldMove = true;
-        Vector3 endPos = new Vector3(endpoint.position.x, cachedTr.position.y, cachedTr.position.z);
+
+        Vector3 endPos = new Vector3(endpoint.localPosition.x, cachedTr.localPosition.y, cachedTr.localPosition.z);
 
         while (shouldMove)
         {
             if (paused)
                 yield return null;
 
-            cachedTr.position = Vector3.MoveTowards(cachedTr.position, endPos, velocity * Time.deltaTime);
+            cachedTr.localPosition = Vector3.MoveTowards(cachedTr.localPosition, endPos, velocity * Time.deltaTime);
 
-            if ((endpoint.position - cachedTr.position).sqrMagnitude < distThresh)
+            if ((endPos - cachedTr.localPosition).sqrMagnitude < distThresh)
             {
                 shouldMove = false;
             }

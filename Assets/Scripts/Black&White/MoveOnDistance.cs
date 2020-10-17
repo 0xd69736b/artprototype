@@ -110,6 +110,7 @@ public class MoveOnDistance : MonoBehaviour
         if (distance < float.Epsilon)
         {
             activated = false;
+            onMoveFinished?.Invoke();
             return;
         }
 
