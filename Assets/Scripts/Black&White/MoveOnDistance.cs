@@ -59,9 +59,6 @@ public class MoveOnDistance : MonoBehaviour
 
         while (shouldMove)
         {
-            if (paused)
-                yield return null;
-
             float distToEnd = (endpoint - cachedTr.localPosition).sqrMagnitude;
 
             if (distToEnd < distThresh)

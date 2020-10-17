@@ -35,37 +35,13 @@ public class BlackAndWhite : ArObject
     public override void Show()
     {
         gameObject.SetActive(true);
-        ResumeControls();
-
-        for (int i = 0; i < moveOnDistances.Length; ++i)
-        {
-            moveOnDistances[i].Resume();
-        }
-
-        for (int i = 0; i < simpleMovers.Length; ++i)
-        {
-            simpleMovers[i].Resume();
-        }
-
-        for (int i = 0; i < aNimatorActivators.Length; ++i)
-        {
-            aNimatorActivators[i].DoActivation();
-        }
+        Activate();
     }
 
     [ContextMenu("Hide")]
     public override void Hide()
     {
-        PauseControls();
-        for (int i = 0; i < moveOnDistances.Length; ++i)
-        {
-            moveOnDistances[i].Pause();
-        }
-
-        for (int i = 0; i < simpleMovers.Length; ++i)
-        {
-            simpleMovers[i].Pause();
-        }
+        Deactivate();
         gameObject.SetActive(false);
     }
 
@@ -112,6 +88,44 @@ public class BlackAndWhite : ArObject
             }
 
             
+        }
+    }
+
+    private void Activate()
+    {
+        movesFinished = 0;
+
+        for (int i = 0; i < moveOnDistances.Length; ++i)
+        {
+            moveOnDistances[i].Activate();
+        }
+
+        for (int i = 0; i < simpleMovers.Length; ++i)
+        {
+            simpleMovers[i].Activate();
+        }
+
+        for (int i = 0; i < aNimatorActivators.Length; ++i)
+        {
+            aNimatorActivators[i].DoActivation();
+        }
+    }
+
+    private void Deactivate()
+    {
+        for (int i = 0; i < moveOnDistances.Length; ++i)
+        {
+            moveOnDistances[i].Deactivate();
+        }
+
+        for (int i = 0; i < simpleMovers.Length; ++i)
+        {
+            simpleMovers[i].Deactivate();
+        }
+
+        for (int i = 0; i < aNimatorActivators.Length; ++i)
+        {
+            aNimatorActivators[i].DoDeactivation();
         }
     }
 
