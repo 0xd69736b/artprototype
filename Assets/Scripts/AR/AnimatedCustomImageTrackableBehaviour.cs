@@ -2,7 +2,9 @@
 using System.Collections.Generic;
 using maxstAR;
 using UnityEditor;
+#if UNITY_EDITOR
 using UnityEditor.SceneManagement;
+#endif
 using UnityEngine;
 
 public class AnimatedCustomImageTrackableBehaviour : AbstractImageTrackableBehaviour
@@ -54,7 +56,7 @@ public class AnimatedCustomImageTrackableBehaviour : AbstractImageTrackableBehav
 
 }
 
-
+#if UNITY_EDITOR
 [CustomEditor(typeof(AnimatedCustomImageTrackableBehaviour))]
 public class AnimatedCustomImageTrackableBehaviourEditor : Editor
 {
@@ -144,3 +146,4 @@ public class AnimatedCustomImageTrackableBehaviourEditor : Editor
         }
     }
 }
+#endif
