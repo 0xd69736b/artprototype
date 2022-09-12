@@ -60,7 +60,6 @@ SpriteAtlas:
     - {fileID: 2800000, guid: 2b1b314a916723c42880dee27a8e4be1, type: 3}
     - {fileID: 2800000, guid: f7a9d103eea55014d882d17bcaf7bf2a, type: 3}
     - {fileID: 2800000, guid: e6424187f5fd4fc428655de7ba3a797d, type: 3}
-    totalSpriteSurfaceArea: 3823674
     bindAsDefault: 1
   m_MasterAtlas: {fileID: 0}
   m_PackedSprites:
